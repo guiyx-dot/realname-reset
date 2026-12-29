@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>实名认证 · 重置次数 · 需求说明</title>
+  <style>
+    :root { --bg: #f3f5f7; --ink: #1f1f1f; --sub: #595959; --line: #e6e8eb; --teal: #13c2c2; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; font-size: 14px; line-height: 1.6; }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 28px 20px 64px; }
+    h1 { margin: 0; font-size: 26px; }
+    h2 { margin: 0 0 12px; font-size: 16px; }
+    .lead { margin: 8px 0 0; color: var(--sub); }
+    .card { background: #fff; border-radius: 12px; padding: 18px; margin-top: 16px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    th { background: #fafafa; color: var(--sub); font-weight: 550; }
+    td.item, th.item { white-space: nowrap; width: 88px; }
+    figure { margin: 14px 0 0; }
+    img { width: 100%; border: 1px solid var(--line); border-radius: 8px; display: block; }
+    .ops a { color: var(--teal); margin-right: 10px; text-decoration: none; }
+    .ops a.new { font-weight: 650; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>实名认证 · 重置次数</h1>
+    <p class="lead">用户在 C 端做实名认证，目前有 10 次机会。实名认证要收费。最近主要走上传身份证正反面，用户容易连续失败。超过次数的用户，在数字中台「支付宝消费分 → 支付宝消费分账户」的操作里，新增【重置实名认证次数】，由后台手动增加该用户的实名认证次数。</p>
+
+    <section class="card">
+      <h2>当前页面</h2>
+      <figure>
+        <img src="assets/realname-reset/01-account.png" alt="支付宝消费分账户，操作列目前只有编辑" />
+      </figure>
+    </section>
+
+    <section class="card">
+      <h2>改动内容</h2>
+      <table>
+        <thead><tr><th class="item">项</th><th>现在</th><th>改为</th></tr></thead>
+        <tbody>
+          <tr>
+            <td class="item">次数</td>
+            <td>C 端实名认证有 10 次机会。用完后用户不能再认证</td>
+            <td>超过次数的用户，后台可以手动增加实名认证次数</td>
+          </tr>
+          <tr>
+            <td class="item">操作</td>
+            <td>支付宝消费分账户的操作列只有【编辑】</td>
+            <td>操作列新增【重置实名认证次数】</td>
+          </tr>
+        </tbody>
+      </table>
+      <table style="margin-top:16px">
+        <thead>
+          <tr><th>用户手机号</th><th>姓名</th><th>所属商户</th><th>操作</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>139****9491</td>
+            <td>王*荣</td>
+            <td>成交链路自动化商户</td>
+            <td class="ops"><a href="#">编辑</a><a class="new" href="#">重置实名认证次数</a></td>
+          </tr>
+          <tr>
+            <td>139****2333</td>
+            <td>王*荣</td>
+            <td>成交链路自动化商户</td>
+            <td class="ops"><a href="#">编辑</a><a class="new" href="#">重置实名认证次数</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </div>
+</body>
+</html>
